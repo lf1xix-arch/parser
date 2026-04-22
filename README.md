@@ -31,4 +31,4 @@
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone [https://github.com/ВАШ_НИК/Avito-Sniper-Bot.git](https://github.com/ВАШ_НИК/Avito-Sniper-Bot.git)
+   git clone https://github.com/lf1xix-arch/parser.git
